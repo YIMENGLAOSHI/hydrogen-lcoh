@@ -1,0 +1,2 @@
+﻿vendor,date,hours,avg_kwh_per_nm3,basis_hhv_lhv,system_boundary,source_file,source_sha256,notes
+隆基氢能,,,,HHV|LHV,槽体|槽体+整流|系统,,,逐时数据另附
